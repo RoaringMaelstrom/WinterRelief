@@ -36,6 +36,13 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
+
+# python (Flask API)
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
 
 # vercel
 .vercel
@@ -43,3 +50,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+CSE370_Project_Proposal_Template*.pdf
+
+AGENTS.md
+CLAUDE.md
+ReliefLink*
+docs
